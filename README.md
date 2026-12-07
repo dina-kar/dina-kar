@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hey, I'm Dinakaran V 👋</h1>
-  <p><strong>Systems & Data Infrastructure Engineer · Core at Ostrium Labs</strong></p>
+  <p><strong>Systems & Data Infrastructure Engineer</strong></p>
   <p>
     <em>From cosmic-ray muon telescope instrumentation to distributed storage engines, real-time streaming & AI observability.</em>
   </p>
